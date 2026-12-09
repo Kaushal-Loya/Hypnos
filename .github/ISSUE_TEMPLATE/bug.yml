@@ -1,0 +1,21 @@
+name: Something isn't working
+description: Report a bug or a problem in Hypnos
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you say or do, and what did Hypnos do?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Filled in by Hypnos (version, system, diagnostics). You can remove anything.
+      render: text
