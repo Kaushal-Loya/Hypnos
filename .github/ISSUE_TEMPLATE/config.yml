@@ -1,1 +1,5 @@
 blank_issues_enabled: true
+contact_links:
+  - name: Download Hypnos
+    url: https://github.com/Kaushal-Loya/Hypnos/releases/latest
+    about: The newest version for Windows, Mac and Linux.
