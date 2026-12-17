@@ -3,7 +3,7 @@
 **A voice assistant that lives on your laptop.** Say *"Hey Hypno"*: it wakes up, listens, does
 what you asked on your computer, and answers out loud.
 
-**Website: [hypnos.kaushalloya.in](https://hypnos.kaushalloya.in)**
+**Website: [hypnos.kaushalloya.in](https://hypnos.kaushalloya.in) · Documentation: [hypnos.kaushalloya.in/docs](https://hypnos.kaushalloya.in/docs/)**
 
 - **Private by default.** Hearing you, understanding you and acting all happen on your own
   computer. It works fully offline, with no account and no tracking.
@@ -76,6 +76,8 @@ Unpack the `.tar.gz` and run `./Hypnos` inside the `Hypnos` folder. Reading sele
 *"tell Mom I'll be late"* · *"play Blinding Lights on Spotify"* · *"close it"* · *"explain this"*
 (with text selected) · *"remember that my sister's birthday is in May"* · *"what can you do?"*
 
+The [command reference](https://hypnos.kaushalloya.in/docs/using/commands) lists everything.
+
 ## What it can do
 
 | Area | Examples |
@@ -116,6 +118,16 @@ Both setups share Hypnos's own command model, so everyday commands are just as q
 - Keys for online providers are kept in their own file on your computer.
 - No usage tracking or analytics. History and memory stay on your computer, and you can view and
   delete them in the Hub.
+
+## Documentation
+
+Everything about using and building on Hypnos is at **[hypnos.kaushalloya.in/docs](https://hypnos.kaushalloya.in/docs/)**:
+
+- [Install](https://hypnos.kaushalloya.in/docs/guide/install) and [your first commands](https://hypnos.kaushalloya.in/docs/guide/first-commands)
+- [Command reference](https://hypnos.kaushalloya.in/docs/using/commands): everything you can say
+- [Settings](https://hypnos.kaushalloya.in/docs/settings/hub) and [privacy and safety](https://hypnos.kaushalloya.in/docs/privacy)
+- For developers: the [event protocol API](https://hypnos.kaushalloya.in/docs/developers/protocol), [plugins (MCP)](https://hypnos.kaushalloya.in/docs/developers/plugins) and the [command line](https://hypnos.kaushalloya.in/docs/developers/cli)
+- [Troubleshooting](https://hypnos.kaushalloya.in/docs/help/troubleshooting) and [FAQ](https://hypnos.kaushalloya.in/docs/help/faq)
 
 ## Report a problem or suggest an idea
 
