@@ -3,6 +3,8 @@
 **A voice assistant that lives on your laptop.** Say *"Hey Hypno"*: it wakes up, listens, does
 what you asked on your computer, and answers out loud.
 
+**Website: [hypnos.kaushalloya.in](https://hypnos.kaushalloya.in)**
+
 - **Private by default.** Hearing you, understanding you and acting all happen on your own
   computer. It works fully offline, with no account and no tracking.
 - **Understands you in your own words**, in English, Hindi and Hinglish. Hypnos's own command
