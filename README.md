@@ -121,7 +121,3 @@ Both setups share Hypnos's own command model, so everyday commands are just as q
   choose, a short diagnostics report (no keys, contacts or memory).
 - **Here:** [open an issue](../../issues/new/choose): *Something isn't working* or *An idea*.
 
-## About this repository
-
-This is Hypnos's public home: downloads, updates and feedback. The source code is developed
-separately and isn't public.
